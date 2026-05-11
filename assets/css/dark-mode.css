@@ -122,6 +122,11 @@ body.light-theme .nav-link.active {
     color: var(--accent-orange) !important;
 }
 
+body.light-theme .social-btn {
+    border-color: rgba(0, 0, 0, 0.1) !important;
+    color: #0D0D0D !important;
+}
+
 body.light-theme .dropdown-menu {
     background-color: #FFFFFF;
     border-color: #E5E7EB;

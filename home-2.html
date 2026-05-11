@@ -173,8 +173,6 @@
                 </div>
                 <div class="col-lg-6" data-aos="fade-left">
                     <div class="position-relative">
-                        <div class="bg-accent position-absolute top-0 start-0 w-100 h-100 translate-middle-x translate-middle-y opacity-10"
-                            style="z-index: -1;"></div>
                         <img src="assets/images/hero-1.png" alt="Technical Process"
                             class="img-fluid border border-secondary p-2">
                     </div>
@@ -186,15 +184,15 @@
     <!-- Component Spotlight -->
     <section class="bg-black overflow-hidden">
         <div class="container">
-            <div class="row align-items-center g-5">
+            <div class="row g-0 align-items-stretch" style="max-height: 600px;">
                 <div class="col-lg-6 order-lg-2" data-aos="fade-left">
-                    <div class="p-5 border border-accent">
+                    <div class="p-4 border border-accent h-100 d-flex flex-column justify-content-center">
                         <h6 class="text-accent mb-3">REBUILD OF THE MONTH</h6>
-                        <h2 class="display-5 mb-4">Fox 38 Factory: Custom Valving Deep Dive</h2>
-                        <p class="mb-4">This month we optimized a Fox 38 for a 95kg enduro racer who found the stock
+                        <h2 class="display-5 mb-3">Fox 38 Factory: Custom Valving Deep Dive</h2>
+                        <p class="mb-3 small">This month we optimized a Fox 38 for a 95kg enduro racer who found the stock
                             tune too linear. We modified the high-speed compression shim stack and increased air volume
                             for a more supportive mid-stroke.</p>
-                        <ul class="list-unstyled mb-5">
+                        <ul class="list-unstyled mb-3">
                             <li class="mb-2"><i data-lucide="zap" class="text-accent me-2"></i> Custom HSC/LSC Valving
                             </li>
                             <li class="mb-2"><i data-lucide="zap" class="text-accent me-2"></i> Low-Friction Seal Kit
@@ -202,13 +200,17 @@
                             <li class="mb-2"><i data-lucide="zap" class="text-accent me-2"></i> Motorex 2.5wt Race Fluid
                             </li>
                         </ul>
-                        <a href="service-details.html" class="btn btn-primary-trailtune btn-trailtune">VIEW PROJECT
-                            SPECS</a>
+                        <div>
+                            <a href="service-details.html" class="btn btn-primary-trailtune btn-trailtune">VIEW PROJECT
+                                SPECS</a>
+                        </div>
                     </div>
                 </div>
                 <div class="col-lg-6 order-lg-1" data-aos="fade-right">
-                    <img src="assets/images/service-fork.png" alt="Fork Spotlight"
-                        class="img-fluid border border-secondary p-2">
+                    <div class="h-100 overflow-hidden">
+                        <img src="assets/images/service-fork.png" alt="Fork Spotlight"
+                            class="w-100 h-100 object-fit-cover border border-secondary p-2">
+                    </div>
                 </div>
             </div>
         </div>
@@ -275,28 +277,28 @@
     <section class="py-0 border-top border-bottom border-secondary">
         <div class="container-fluid p-0">
             <div class="row g-0">
-                <div class="col-md-2 col-4">
-                    <img src="assets/images/hero-1.png" class="img-fluid grayscale-filter insta-grid-img"
+                <div class="col-lg-2 col-md-4 col-12">
+                    <img src="assets/images/hero-1.png" class="img-fluid grayscale-filter insta-grid-img w-100"
                         alt="Insta 1">
                 </div>
-                <div class="col-md-2 col-4">
-                    <img src="assets/images/service-shock.png" class="img-fluid grayscale-filter insta-grid-img"
+                <div class="col-lg-2 col-md-4 col-12">
+                    <img src="assets/images/service-shock.png" class="img-fluid grayscale-filter insta-grid-img w-100"
                         alt="Insta 2">
                 </div>
-                <div class="col-md-2 col-4">
-                    <img src="assets/images/img3.jpg" class="img-fluid grayscale-filter insta-grid-img"
+                <div class="col-lg-2 col-md-4 col-12">
+                    <img src="assets/images/img3.jpg" class="img-fluid grayscale-filter insta-grid-img w-100"
                         alt="Insta 3">
                 </div>
-                <div class="col-md-2 col-4 d-none d-md-block">
-                    <img src="assets/images/hero-2.png" class="img-fluid grayscale-filter insta-grid-img"
+                <div class="col-lg-2 col-md-4 col-12">
+                    <img src="assets/images/hero-2.png" class="img-fluid grayscale-filter insta-grid-img w-100"
                         alt="Insta 4">
                 </div>
-                <div class="col-md-2 col-4 d-none d-md-block">
-                    <img src="assets/images/service-fork.png" class="img-fluid grayscale-filter insta-grid-img"
+                <div class="col-lg-2 col-md-4 col-12">
+                    <img src="assets/images/service-fork.png" class="img-fluid grayscale-filter insta-grid-img w-100"
                         alt="Insta 5">
                 </div>
-                <div class="col-md-2 col-4 d-none d-md-block">
-                    <img src="assets/images/blog-1.png" class="img-fluid grayscale-filter insta-grid-img"
+                <div class="col-lg-2 col-md-4 col-12">
+                    <img src="assets/images/blog-1.png" class="img-fluid grayscale-filter insta-grid-img w-100"
                         alt="Insta 6">
                 </div>
             </div>
@@ -352,15 +354,8 @@
             </div>
             <hr class="my-5 border-secondary">
             <div class="row align-items-center">
-                <div class="col-md-6 text-center text-md-start">
+                <div class="col-12 text-center">
                     <p class="small mb-0 opacity-50">&copy; 2026 TrailTune MTB Works. All rights reserved.</p>
-                </div>
-                <div class="col-md-6 text-center text-md-end">
-                    <div class="d-flex gap-3 justify-content-center justify-content-md-end">
-                        <a href="#" class="opacity-50"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="opacity-50"><i class="fab fa-youtube"></i></a>
-                        <a href="#" class="opacity-50"><i class="fab fa-twitter"></i></a>
-                    </div>
                 </div>
             </div>
         </div>
