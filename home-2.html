@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrailTune | Race-Ready MTB Suspension Specialists</title>
+    <meta name="description"
+        content="High-performance suspension tuning for racers and chargers. Sub-48hr race prep and custom valving.">
+
+    <!-- CSS Frameworks & Plugins -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+    <style>
+        .speed-lines {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .speed-line {
+            position: absolute;
+            background: linear-gradient(90deg, transparent, var(--accent-orange), transparent);
+            height: 1px;
+            width: 200px;
+            opacity: 0.3;
+            animation: moveLines 1.5s linear infinite;
+        }
+
+        @keyframes moveLines {
+            from {
+                transform: translateX(-200px);
+            }
+
+            to {
+                transform: translateX(100vw);
+            }
+        }
+    </style>
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="dark-theme">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i data-lucide="mountain" class="me-2 text-accent"></i>
+                TrailTune<span class="text-accent">.</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i data-lucide="menu"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Home
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="homeDropdown">
+                            <li><a class="dropdown-item" href="index.html">Home 1</a></li>
+                            <li><a class="dropdown-item" href="home-2.html">Home 2</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="service-details.html">Suspension Tuning</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="ms-lg-4 d-flex align-items-center mt-3 mt-lg-0">
+                    <button id="theme-toggle" class="btn btn-link p-0 me-3"><i data-lucide="sun"></i></button>
+                    <button id="rtl-toggle" class="btn btn-link p-0 me-3"><i
+                            data-lucide="arrow-left-right"></i></button>
+                    <a href="signup.html" class="btn btn-primary-trailtune btn-trailtune btn-sm">Signup</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Speed Lines -->
+    <section class="hero-section position-relative vh-100 d-flex align-items-center overflow-hidden bg-black">
+        <div class="speed-lines">
+            <div class="speed-line" style="top: 20%; animation-delay: 0.1s;"></div>
+            <div class="speed-line" style="top: 40%; animation-delay: 0.5s;"></div>
+            <div class="speed-line" style="top: 60%; animation-delay: 0.3s;"></div>
+            <div class="speed-line" style="top: 80%; animation-delay: 0.8s;"></div>
+        </div>
+        <div class="position-absolute top-0 start-0 w-100 h-100 z-index-0">
+            <img src="assets/images/hero-2-new.png" alt="Race MTB" class="w-100 h-100 object-fit-cover opacity-40">
+        </div>
+        <div class="container z-index-2 text-center text-white">
+            <div class="row justify-content-center">
+                <div class="col-lg-10" data-aos="fade-up">
+                    <div class="hero-content-wrapper">
+                        <h1 class="display-1 mb-3 text-white">Race-Ready. <span class="text-accent">Every Trail.</span>
+                        </h1>
+                        <h2 class="h3 mb-5 text-uppercase fw-normal text-white">Sub-48hr Race Prep | Custom Valving |
+                            Pro-Level Tuning</h2>
+                        <div class="d-flex flex-wrap gap-3 justify-content-center">
+                            <a href="contact.html" class="btn btn-primary-trailtune btn-trailtune btn-lg">Schedule Race
+                                Prep</a>
+                            <a href="services.html" class="btn btn-outline-trailtune btn-trailtune btn-lg">Custom
+                                Valving Info</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Performance Stats Bar -->
+    <div class="bg-dark-section border-top border-bottom border-secondary py-4">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3">
+                    <h2 class="h1 text-accent mb-0">48H</h2>
+                    <small class="text-uppercase opacity-50">RACE TURNAROUND</small>
+                </div>
+                <div class="col-md-3">
+                    <h2 class="h1 text-accent mb-0">100%</h2>
+                    <small class="text-uppercase opacity-50">DYNO TESTED</small>
+                </div>
+                <div class="col-md-3">
+                    <h2 class="h1 text-accent mb-0">PRO</h2>
+                    <small class="text-uppercase opacity-50">ENDURO & DH SPEC</small>
+                </div>
+                <div class="col-md-3">
+                    <h2 class="h1 text-accent mb-0">FACTORY</h2>
+                    <small class="text-uppercase opacity-50">CERTIFIED REBUILDS</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Technical Process Deep-Dive -->
+    <section>
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h6 class="text-accent mb-3">THE TrailTune STANDARD</h6>
+                    <h2 class="display-4 mb-4">We Don't Just Rebuild. <br>We Optimize.</h2>
+                    <p class="lead mb-5">Our race-prep process is more than just new seals. We analyze your telemetry
+                        (if available) and riding feedback to rebuild your suspension with custom shim stacks and
+                        friction-reducing treatments.</p>
+                    <div class="row g-4">
+                        <div class="col-sm-6">
+                            <h4 class="h5"><i data-lucide="microscope" class="text-accent me-2"></i> Shim Stack Analysis
+                            </h4>
+                            <p class="small opacity-75">Custom valving tailored to your weight and aggression.</p>
+                        </div>
+                        <div class="col-sm-6">
+                            <h4 class="h5"><i data-lucide="droplets" class="text-accent me-2"></i> Fluid Dynamics</h4>
+                            <p class="small opacity-75">Vacuum bleeding ensures zero air in the damper.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="position-relative">
+                        <div class="bg-accent position-absolute top-0 start-0 w-100 h-100 translate-middle-x translate-middle-y opacity-10"
+                            style="z-index: -1;"></div>
+                        <img src="assets/images/hero-1.png" alt="Technical Process"
+                            class="img-fluid border border-secondary p-2">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Component Spotlight -->
+    <section class="bg-black overflow-hidden">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 order-lg-2" data-aos="fade-left">
+                    <div class="p-5 border border-accent">
+                        <h6 class="text-accent mb-3">REBUILD OF THE MONTH</h6>
+                        <h2 class="display-5 mb-4">Fox 38 Factory: Custom Valving Deep Dive</h2>
+                        <p class="mb-4">This month we optimized a Fox 38 for a 95kg enduro racer who found the stock
+                            tune too linear. We modified the high-speed compression shim stack and increased air volume
+                            for a more supportive mid-stroke.</p>
+                        <ul class="list-unstyled mb-5">
+                            <li class="mb-2"><i data-lucide="zap" class="text-accent me-2"></i> Custom HSC/LSC Valving
+                            </li>
+                            <li class="mb-2"><i data-lucide="zap" class="text-accent me-2"></i> Low-Friction Seal Kit
+                            </li>
+                            <li class="mb-2"><i data-lucide="zap" class="text-accent me-2"></i> Motorex 2.5wt Race Fluid
+                            </li>
+                        </ul>
+                        <a href="service-details.html" class="btn btn-primary-trailtune btn-trailtune">VIEW PROJECT
+                            SPECS</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1" data-aos="fade-right">
+                    <img src="assets/images/service-fork.png" alt="Fork Spotlight"
+                        class="img-fluid border border-secondary p-2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Athlete Testimonials -->
+    <section>
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-accent">TESTED ON THE EDGE</h6>
+                <h2 class="display-4">What the Pros Say</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up">
+                    <div class="card card-trailtune p-4 h-100">
+                        <p class="fst-italic mb-4">"Mercer's tune on my DH bike changed my season. The traction in
+                            high-speed chatter is unreal now. I can trust the front end to hold lines I couldn't touch
+                            before."</p>
+                        <div class="d-flex align-items-center mt-auto">
+                            <div class="bg-accent rounded-circle me-3 d-flex align-items-center justify-content-center text-white fw-bold"
+                                style="width: 44px; height: 44px;">M</div>
+                            <div>
+                                <h6 class="mb-0 text-white">Marcus Thorne</h6>
+                                <small class="text-white opacity-75 text-uppercase">DH Racer | Santa Cruz V10</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card card-trailtune p-4 h-100">
+                        <p class="fst-italic mb-4">"If you're racing Enduro, you need TrailTune. They understand the
+                            balance between support and comfort for 6-hour race days. My Lyrik has never felt better."
+                        </p>
+                        <div class="d-flex align-items-center mt-auto">
+                            <div class="bg-accent rounded-circle me-3 d-flex align-items-center justify-content-center text-white fw-bold"
+                                style="width: 44px; height: 44px;">S</div>
+                            <div>
+                                <h6 class="mb-0 text-white">Sarah Jenkins</h6>
+                                <small class="text-white opacity-75 text-uppercase">Enduro Athlete | Specialized
+                                    Enduro</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card card-trailtune p-4 h-100">
+                        <p class="fst-italic mb-4">"Precision is the word. The attention to detail Jake puts into shim
+                            stacks is something you'd usually only see in a Factory team pit garage."</p>
+                        <div class="d-flex align-items-center mt-auto">
+                            <div class="bg-accent rounded-circle me-3 d-flex align-items-center justify-content-center text-white fw-bold"
+                                style="width: 44px; height: 44px;">L</div>
+                            <div>
+                                <h6 class="mb-0 text-white">Leo Rossi</h6>
+                                <small class="text-white opacity-75 text-uppercase">Trail Guide | Whistler, BC</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed Strip Placeholder -->
+    <section class="py-0 border-top border-bottom border-secondary">
+        <div class="container-fluid p-0">
+            <div class="row g-0">
+                <div class="col-md-2 col-4">
+                    <img src="assets/images/hero-1.png" class="img-fluid grayscale-filter insta-grid-img"
+                        alt="Insta 1">
+                </div>
+                <div class="col-md-2 col-4">
+                    <img src="assets/images/service-shock.png" class="img-fluid grayscale-filter insta-grid-img"
+                        alt="Insta 2">
+                </div>
+                <div class="col-md-2 col-4">
+                    <img src="assets/images/img3.jpg" class="img-fluid grayscale-filter insta-grid-img"
+                        alt="Insta 3">
+                </div>
+                <div class="col-md-2 col-4 d-none d-md-block">
+                    <img src="assets/images/hero-2.png" class="img-fluid grayscale-filter insta-grid-img"
+                        alt="Insta 4">
+                </div>
+                <div class="col-md-2 col-4 d-none d-md-block">
+                    <img src="assets/images/service-fork.png" class="img-fluid grayscale-filter insta-grid-img"
+                        alt="Insta 5">
+                </div>
+                <div class="col-md-2 col-4 d-none d-md-block">
+                    <img src="assets/images/blog-1.png" class="img-fluid grayscale-filter insta-grid-img"
+                        alt="Insta 6">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer Placeholder (Reused) -->
+    <!-- Footer Placeholder -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a class="navbar-brand d-flex align-items-center mb-4" href="index.html">
+                        <i data-lucide="mountain" class="me-2 text-accent"></i>
+                        TrailTune<span class="text-accent">.</span>
+                    </a>
+                    <p class="opacity-75 mb-4">Premium MTB suspension workshop based in Whistler, BC. We specialize in
+                        keeping your ride plush, fast, and reliable.</p>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="footer-social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="footer-title">Services</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Fork Service</a></li>
+                        <li><a href="#">Shock Rebuild</a></li>
+                        <li><a href="#">Custom Tuning</a></li>
+                        <li><a href="#">Race Prep</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="footer-title">Company</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Tech Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="footer-title">Join the Workshop</h5>
+                    <p class="small opacity-75">Get monthly setup guides, service tips & early booking priority.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control newsletter-input" placeholder="Email Address">
+                        <button class="btn btn-primary-trailtune" type="button">Join</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-5 border-secondary">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="small mb-0 opacity-50">&copy; 2026 TrailTune MTB Works. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="d-flex gap-3 justify-content-center justify-content-md-end">
+                        <a href="#" class="opacity-50"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="opacity-50"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="opacity-50"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top Button -->
+    <button id="scroll-top" title="Go to top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

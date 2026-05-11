@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrailTune | MTB Suspension Tuning & Repair Specialist</title>
+    <meta name="description"
+        content="Precision mountain bike suspension service. Fork rebuilds, shock servicing, and custom tuning for riders who refuse to settle for a mediocre ride.">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+    <!-- CSS Frameworks & Plugins -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="dark-theme">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i data-lucide="mountain" class="me-2 text-accent"></i>
+                TrailTune<span class="text-accent">.</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i data-lucide="menu"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Home
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="homeDropdown">
+                            <li><a class="dropdown-item" href="index.html">Home 1</a></li>
+                            <li><a class="dropdown-item" href="home-2.html">Home 2</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="service-details.html">Suspension Tuning</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="ms-lg-4 d-flex align-items-center mt-3 mt-lg-0">
+                    <button id="theme-toggle" class="btn btn-link p-0 me-3"><i data-lucide="sun"></i></button>
+                    <button id="rtl-toggle" class="btn btn-link p-0 me-3"><i
+                            data-lucide="arrow-left-right"></i></button>
+                    <a href="signup.html" class="btn btn-primary-trailtune btn-trailtune btn-sm">Signup</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section position-relative vh-100 d-flex align-items-center overflow-hidden">
+        <div class="gritty-overlay"></div>
+        <div class="position-absolute top-0 start-0 w-100 h-100 z-index-0">
+            <img src="assets/images/hero-1-new.png" alt="MTB Action" class="w-100 h-100 object-fit-cover opacity-50">
+        </div>
+        <div class="container z-index-2 text-center text-white">
+            <div class="row justify-content-center">
+                <div class="col-lg-10" data-aos="fade-up">
+                    <div class="hero-content-wrapper">
+                        <h1 class="display-1 mb-3 text-white">Ride Better. <span class="text-accent">Tune
+                                Smarter.</span></h1>
+                        <h2 class="h4 mb-4 text-uppercase fw-normal text-white">Service That Goes as Hard as You Do.
+                        </h2>
+                        <p class="lead mb-5 mx-auto text-white">Precision suspension work for riders who refuse to
+                            settle for a mediocre ride. Fork rebuilds, shock servicing, and custom tuning calibrated to
+                            your weight and style.</p>
+                        <div class="d-flex flex-wrap gap-3 justify-content-center">
+                            <a href="contact.html" class="btn btn-primary-trailtune btn-trailtune">Book a Drop-Off</a>
+                            <a href="services.html" class="btn btn-outline-trailtune btn-trailtune">View Service
+                                Menu</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Problem/Solution Section -->
+    <section class="bg-dark-section">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="p-5 border border-secondary">
+                        <h6 class="text-accent mb-4">THE STRUGGLE</h6>
+                        <h2 class="h1 mb-4">Is Your Suspension Holding You Back?</h2>
+                        <ul class="list-unstyled">
+                            <li class="mb-3 d-flex align-items-start"><i data-lucide="x-circle"
+                                    class="text-danger me-3 mt-1"></i> Blown seals & leaking oil after a big season.
+                            </li>
+                            <li class="mb-3 d-flex align-items-start"><i data-lucide="x-circle"
+                                    class="text-danger me-3 mt-1"></i> Harsh ride feel or excessive "stiction" in the
+                                stroke.</li>
+                            <li class="mb-3 d-flex align-items-start"><i data-lucide="x-circle"
+                                    class="text-danger me-3 mt-1"></i> Incorrect spring rate or sag way off target.</li>
+                            <li class="mb-3 d-flex align-items-start"><i data-lucide="x-circle"
+                                    class="text-danger me-3 mt-1"></i> Dead damper feel with no rebound control.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="p-5 border border-accent">
+                        <h6 class="text-accent mb-4">THE TrailTune Solution</h6>
+                        <h2 class="h1 mb-4">Factory Performance, Dialed for You.</h2>
+                        <ul class="list-unstyled">
+                            <li class="mb-3 d-flex align-items-start"><i data-lucide="check-circle"
+                                    class="text-white me-3 mt-1"></i> Full damper rebuilds with vacuum bleeding.</li>
+                            <li class="mb-3 d-flex align-items-start"><i data-lucide="check-circle"
+                                    class="text-white me-3 mt-1"></i> Precision tuning to rider weight & riding style.
+                            </li>
+                            <li class="mb-3 d-flex align-items-start"><i data-lucide="check-circle"
+                                    class="text-white me-3 mt-1"></i> Spring rate optimization (Coil & Air).</li>
+                            <li class="mb-3 d-flex align-items-start"><i data-lucide="check-circle"
+                                    class="text-white me-3 mt-1"></i> Trail-tested setup guides for every customer.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Featured Builds / Before & After -->
+    <section>
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-accent">RESULTS MATTER</h6>
+                <h2 class="display-4">Inside the Workshop</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up">
+                    <div class="card card-trailtune h-100">
+                        <img src="assets/images/factory.jpg" class="card-img-top p-2 result-card-img" alt="Build 1">
+                        <div class="card-body">
+                            <h5 class="text-accent mb-2">Fox 38 Factory</h5>
+                            <p class="small mb-0"><strong>Issue:</strong> Harsh mid-stroke, leaking air spring.</p>
+                            <p class="small text-white"><strong>Result:</strong> 40% reduction in stiction, custom LSC
+                                tune.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card card-trailtune h-100">
+                        <img src="assets/images/rockshock.jpg" class="card-img-top p-2 result-card-img" alt="Build 2">
+                        <div class="card-body">
+                            <h5 class="text-accent mb-2">RockShox SuperDeluxe</h5>
+                            <p class="small mb-0"><strong>Issue:</strong> "Squelching" sound, dead rebound.</p>
+                            <p class="small text-white"><strong>Result:</strong> Full nitrogen recharge, shim stack
+                                rebuild.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card card-trailtune h-100">
+                        <img src="assets/images/TTX22m.jpg" class="card-img-top p-2 result-card-img" alt="Build 3">
+                        <div class="card-body">
+                            <h5 class="text-accent mb-2">Öhlins TTX22m</h5>
+                            <p class="small mb-0"><strong>Issue:</strong> Incorrect spring rate for rider weight.</p>
+                            <p class="small text-white"><strong>Result:</strong> Correct coil swap & HSC optimized for
+                                DH.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Service Highlights Grid -->
+    <section>
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-accent">WHAT WE DO</h6>
+                <h2 class="display-4">Specialist Suspension Services</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card card-trailtune service-card h-100 overflow-hidden">
+                        <img src="assets/images/fork-service.jpg" class="card-img-top p-2" alt="Fork Service"
+                            style="height: 180px; object-fit: cover;">
+                        <div class="card-body p-4">
+                            <h4 class="mb-3">Fork Service</h4>
+                            <p class="small opacity-75">Lower leg & full damper rebuilds for Fox, RockShox, and more.
+                            </p>
+                            <a href="service-details.html" class="mt-auto text-accent fw-bold small">LEARN MORE
+                                &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card card-trailtune service-card h-100 overflow-hidden">
+                        <img src="assets/images/shock.jpg" class="card-img-top p-2" alt="Shock Rebuild"
+                            style="height: 180px; object-fit: cover;">
+                        <div class="card-body p-4">
+                            <h4 class="mb-3">Shock Rebuild</h4>
+                            <p class="small opacity-75">Air can service and full nitrogen-charged damper overhauls.</p>
+                            <a href="service-details.html" class="mt-auto text-accent fw-bold small">LEARN MORE
+                                &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card card-trailtune service-card h-100 overflow-hidden">
+                        <img src="assets/images/custom-tuning.jpg" class="card-img-top p-2" alt="Custom Tuning"
+                            style="height: 180px; object-fit: cover;">
+                        <div class="card-body p-4">
+                            <h4 class="mb-3">Custom Tuning</h4>
+                            <p class="small opacity-75">Internal valving adjustments to match your exact riding style.
+                            </p>
+                            <a href="service-details.html" class="mt-auto text-accent fw-bold small">LEARN MORE
+                                &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card card-trailtune service-card h-100 overflow-hidden">
+                        <img src="assets/images/spring.jpg" class="card-img-top p-2" alt="Spring Setup"
+                            style="height: 180px; object-fit: cover;">
+                        <div class="card-body p-4">
+                            <h4 class="mb-3">Spring Setup</h4>
+                            <p class="small opacity-75">Coil swap or air spring volume tuning for the perfect sag.</p>
+                            <a href="service-details.html" class="mt-auto text-accent fw-bold small">LEARN MORE
+                                &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="bg-dark-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-accent">THE PROCESS</h6>
+                <h2 class="display-4">How It Works</h2>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="step-number mb-4 d-inline-block">
+                        <span class="h2 bg-accent text-white px-3 py-2">01</span>
+                    </div>
+                    <h4>Drop Off</h4>
+                    <p class="small opacity-75">Bring your bike or component to our Whistler workshop.</p>
+                </div>
+                <div class="col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="step-number mb-4 d-inline-block">
+                        <span class="h2 bg-accent text-white px-3 py-2">02</span>
+                    </div>
+                    <h4>Diagnosis</h4>
+                    <p class="small opacity-75">We inspect for wear, damage, and stiction issues.</p>
+                </div>
+                <div class="col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="step-number mb-4 d-inline-block">
+                        <span class="h2 bg-accent text-white px-3 py-2">03</span>
+                    </div>
+                    <h4>Precision Rebuild</h4>
+                    <p class="small opacity-75">Full service with OEM parts and custom tuning.</p>
+                </div>
+                <div class="col-lg-3" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="step-number mb-4 d-inline-block">
+                        <span class="h2 bg-accent text-white px-3 py-2">04</span>
+                    </div>
+                    <h4>Test & Rip</h4>
+                    <p class="small opacity-75">Pick up your dialed suspension and hit the trails.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section>
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-5" data-aos="fade-up">
+                        <h6 class="text-accent">FAQ</h6>
+                        <h2 class="display-4">Technical Questions</h2>
+                    </div>
+                    <div class="accordion accordion-flush bg-transparent border-top" id="faqAccordion">
+                        <div class="accordion-item bg-transparent border-bottom border-secondary" data-aos="fade-up">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent text-white py-4" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    Do I need to bring the whole bike or just the component?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-white">
+                                    Either! You can bring the full bike for a complete setup assessment, or just the
+                                    fork/shock if you're comfortable removing it yourself. We have dedicated bike stands
+                                    for full-bike intake.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-bottom border-secondary" data-aos="fade-up">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent text-white py-4" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    How often should I service my suspension?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-white">
+                                    Most manufacturers recommend a lower leg or air can service every 50 hours of riding
+                                    to keep stiction low and seals fresh. A full damper rebuild is recommended every
+                                    100-200 hours depending on conditions.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-bottom border-secondary" data-aos="fade-up">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent text-white py-4" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    What's the difference between a lower leg service and a full rebuild?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-white">
+                                    A lower leg service focuses on the outer seals and bath oil to restore smoothness. A
+                                    full rebuild involves disassembling the internal damper and air spring, replacing
+                                    all internal seals, and fresh nitrogen/fluid charges.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-bottom border-secondary" data-aos="fade-up">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent text-white py-4" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    Can you tune for my specific riding style and weight?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-white">
+                                    Absolutely. Every full service includes a consultation where we discuss your weight,
+                                    local terrain, and aggression level to set your shim stacks and air volume
+                                    accordingly.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-bottom border-secondary" data-aos="fade-up">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent text-white py-4" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    Do you ship suspension components for remote service?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-white">
+                                    Yes! We handle mail-in service from all over Canada and the US. Just book your slot
+                                    online, and we'll send you a shipping label and instructions.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-bottom border-secondary" data-aos="fade-up">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent text-white py-4" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq6">
+                                    What brands do you work on?
+                                </button>
+                            </h2>
+                            <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-white">
+                                    We are certified for Fox, RockShox, Öhlins, Manitou, and Cane Creek. We also service
+                                    Marzocchi, DVO, MRP, and EXT components.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- More FAQs can be added here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Placeholder -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a class="navbar-brand d-flex align-items-center mb-4" href="index.html">
+                        <i data-lucide="mountain" class="me-2 text-accent"></i>
+                        TrailTune<span class="text-accent">.</span>
+                    </a>
+                    <p class="opacity-75 mb-4">Premium MTB suspension workshop based in Whistler, BC. We specialize in
+                        keeping your ride plush, fast, and reliable.</p>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="footer-social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="footer-title">Services</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Fork Service</a></li>
+                        <li><a href="#">Shock Rebuild</a></li>
+                        <li><a href="#">Custom Tuning</a></li>
+                        <li><a href="#">Race Prep</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="footer-title">Company</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Tech Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="footer-title">Join the Workshop</h5>
+                    <p class="small opacity-75">Get monthly setup guides, service tips & early booking priority.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control newsletter-input" placeholder="Email Address">
+                        <button class="btn btn-primary-trailtune" type="button">Join</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-5 border-secondary">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="small mb-0 opacity-50">&copy; 2026 TrailTune MTB Works. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="d-flex gap-3 justify-content-center justify-content-md-end">
+                        <a href="#" class="opacity-50"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="opacity-50"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="opacity-50"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top Button -->
+    <button id="scroll-top" title="Go to top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

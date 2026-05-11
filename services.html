@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | TrailTune MTB Suspension Specialists</title>
+
+    <!-- CSS Frameworks & Plugins -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="dark-theme">
+
+    <!-- Navigation (Reused) -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i data-lucide="mountain" class="me-2 text-accent"></i>
+                TrailTune<span class="text-accent">.</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Home
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="homeDropdown">
+                            <li><a class="dropdown-item" href="index.html">Home 1</a></li>
+                            <li><a class="dropdown-item" href="home-2.html">Home 2</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="service-details.html">Suspension Tuning</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="ms-lg-4 d-flex align-items-center mt-3 mt-lg-0">
+                    <button id="theme-toggle" class="btn btn-link p-0 me-3"><i data-lucide="sun"></i></button>
+                    <button id="rtl-toggle" class="btn btn-link p-0 me-3"><i
+                            data-lucide="arrow-left-right"></i></button>
+                    <a href="signup.html" class="btn btn-primary-trailtune btn-trailtune btn-sm">Signup</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="bg-accent py-5">
+        <div class="container text-center">
+            <h6 class="text-white" data-aos="fade-up">SERVICE MENU</h6>
+            <h1 class="display-3 text-white" data-aos="fade-up" data-aos-delay="100">Precision Technical Support.</h1>
+        </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <section class="py-5 bg-black border-bottom border-secondary">
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-center gap-3" data-aos="fade-up">
+                <button class="btn btn-outline-trailtune active" data-filter="all">All Services</button>
+                <button class="btn btn-outline-trailtune" data-filter="fork">Fork Services</button>
+                <button class="btn btn-outline-trailtune" data-filter="shock">Shock Services</button>
+                <button class="btn btn-outline-trailtune" data-filter="tuning">Custom Tuning</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Grid -->
+    <section class="pt-0">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Fork Card -->
+                <div class="col-lg-4 col-md-6 service-item fork" data-aos="fade-up">
+                    <div class="card card-trailtune service-card h-100">
+                        <img src="assets/images/service1.jpg" alt="Fork Service" class="card-img-top p-2">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 class="mb-0">Fork Full Rebuild</h4>
+                                <span class="badge bg-accent">72H TURNAROUND</span>
+                            </div>
+                            <p class="small opacity-75 mb-4">Complete disassembly, damper rebuild, new seals, fresh oil,
+                                and precision tuning to rider spec.</p>
+                            <ul class="list-unstyled small mb-4">
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> OEM Seal
+                                    Kit Included</li>
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> Vacuum
+                                    Bleed Damper</li>
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> Full
+                                    Function Test</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="h4 mb-0">From $160</span>
+                                <a href="service-details.html"
+                                    class="btn btn-primary-trailtune btn-trailtune btn-sm">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Shock Card -->
+                <div class="col-lg-4 col-md-6 service-item shock" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card card-trailtune service-card h-100">
+                        <img src="assets/images/service2.jpg" alt="Shock Rebuild" class="card-img-top p-2">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 class="mb-0">Shock Rebuild</h4>
+                                <span class="badge bg-accent">48H TURNAROUND</span>
+                            </div>
+                            <p class="small opacity-75 mb-4">Full nitrogen-charged damper overhaul for high-performance
+                                air and coil shocks.</p>
+                            <ul class="list-unstyled small mb-4">
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> Internal
+                                    Seal Replacement</li>
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> Nitrogen
+                                    Recharge</li>
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> IFP
+                                    Depth Set to Spec</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="h4 mb-0">From $140</span>
+                                <a href="service-details.html"
+                                    class="btn btn-primary-trailtune btn-trailtune btn-sm">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Fork Lower Leg Card -->
+                <div class="col-lg-4 col-md-6 service-item fork" data-aos="fade-up">
+                    <div class="card card-trailtune service-card h-100">
+                        <img src="assets/images/service3.jpg" alt="Lower Leg Service" class="card-img-top p-2">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 class="mb-0">Lower Leg Service</h4>
+                                <span class="badge bg-secondary">24H TURNAROUND</span>
+                            </div>
+                            <p class="small opacity-75 mb-4">The essential mid-season refresh. Replaces wiper seals and
+                                bath oil to keep your fork sliding smooth.</p>
+                            <ul class="list-unstyled small mb-4">
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> SKF/OEM
+                                    Wiper Seals</li>
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> Lower
+                                    Leg Flush & Clean</li>
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> Fresh
+                                    Bath Oil</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="h4 mb-0">From $85</span>
+                                <a href="contact.html" class="btn btn-primary-trailtune btn-trailtune btn-sm">Book</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Shock Air Can Card -->
+                <div class="col-lg-4 col-md-6 service-item shock" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card card-trailtune service-card h-100">
+                        <img src="assets/images/service4.jpg" alt="Air Can Service" class="card-img-top p-2">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 class="mb-0">Air Can Service</h4>
+                                <span class="badge bg-secondary">24H TURNAROUND</span>
+                            </div>
+                            <p class="small opacity-75 mb-4">Restore air spring consistency. Includes seal kit,
+                                cleaning, and volume spacer adjustment.</p>
+                            <ul class="list-unstyled small mb-4">
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> Air
+                                    Spring Seal Kit</li>
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> Clean &
+                                    Lubricate</li>
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> Sag
+                                    Verification</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="h4 mb-0">From $75</span>
+                                <a href="contact.html" class="btn btn-primary-trailtune btn-trailtune btn-sm">Book</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Setup & Tuning Card -->
+                <div class="col-lg-4 col-md-6 service-item tuning" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card card-trailtune service-card h-100">
+                        <img src="assets/images/service5.jpg" alt="Setup & Tuning" class="card-img-top p-2">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 class="mb-0">Setup & Tuning</h4>
+                                <span class="badge bg-forest-green">DIALED</span>
+                            </div>
+                            <p class="small opacity-75 mb-4">Complete on-bike assessment. We dial your sag, rebound, and
+                                compression to your specific riding style.</p>
+                            <ul class="list-unstyled small mb-4">
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> Sag &
+                                    Volume Tuning</li>
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> Clicker
+                                    Setup Guide</li>
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> Terrain
+                                    Consultation</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="h4 mb-0">From $80</span>
+                                <a href="contact.html" class="btn btn-primary-trailtune btn-trailtune btn-sm">Book</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Spring Rate Card -->
+                <div class="col-lg-4 col-md-6 service-item tuning" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card card-trailtune service-card h-100">
+                        <img src="assets/images/service6.jpg" alt="Spring Rate" class="card-img-top p-2">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 class="mb-0">Spring Rate Opt.</h4>
+                                <span class="badge bg-dark">COIL & AIR</span>
+                            </div>
+                            <p class="small opacity-75 mb-4">Optimization for coil swaps or air spring volume tuning for
+                                the correct rate and progression.</p>
+                            <ul class="list-unstyled small mb-4">
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> Coil
+                                    Spring Sizing</li>
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i> Volume
+                                    Spacer Tuning</li>
+                                <li class="mb-2"><i data-lucide="check" class="text-accent me-2" size="16"></i>
+                                    Bottom-Out Control</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="h4 mb-0">From $50</span>
+                                <a href="contact.html"
+                                    class="btn btn-primary-trailtune btn-trailtune btn-sm">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="bg-dark-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h6 class="text-accent">WHICH SERVICE DO I NEED?</h6>
+                <h2>Lower Leg vs Full Rebuild</h2>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-dark table-bordered border-secondary text-center">
+                    <thead>
+                        <tr class="bg-dark">
+                            <th class="py-4">Feature</th>
+                            <th class="py-4">Lower Leg Service</th>
+                            <th class="py-4 text-accent">Full Damper Rebuild</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="py-3">Wiper Seals Replace</td>
+                            <td class="py-3 text-success"><i data-lucide="check"></i></td>
+                            <td class="py-3 text-success"><i data-lucide="check"></i></td>
+                        </tr>
+                        <tr>
+                            <td class="py-3">Bath Oil Change</td>
+                            <td class="py-3 text-success"><i data-lucide="check"></i></td>
+                            <td class="py-3 text-success"><i data-lucide="check"></i></td>
+                        </tr>
+                        <tr>
+                            <td class="py-3">Damper Oil Bleed</td>
+                            <td class="py-3 text-danger"><i data-lucide="x"></i></td>
+                            <td class="py-3 text-success"><i data-lucide="check"></i></td>
+                        </tr>
+                        <tr>
+                            <td class="py-3">Internal Seals</td>
+                            <td class="py-3 text-danger"><i data-lucide="x"></i></td>
+                            <td class="py-3 text-success"><i data-lucide="check"></i></td>
+                        </tr>
+                        <tr>
+                            <td class="py-3">Frequency</td>
+                            <td class="py-3">Every 50 Hours</td>
+                            <td class="py-3 text-accent">Every 100-200 Hours</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Service Benefits -->
+    <section class="py-5 bg-black border-top border-secondary">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-4" data-aos="fade-up">
+                    <i data-lucide="shield-check" class="text-accent mb-3" size="40"></i>
+                    <h5>90-Day Warranty</h5>
+                    <p class="small opacity-50 mb-0">Peace of mind on every internal component we service.</p>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <i data-lucide="microscope" class="text-accent mb-3" size="40"></i>
+                    <h5>Precision Diagnostic</h5>
+                    <p class="small opacity-50 mb-0">We find the issues hidden deep within the shim stacks.</p>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <i data-lucide="truck" class="text-accent mb-3" size="40"></i>
+                    <h5>Fast Turnaround</h5>
+                    <p class="small opacity-50 mb-0">Minimize downtime and maximize trail time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Simplified) -->
+    <!-- Footer Placeholder -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a class="navbar-brand d-flex align-items-center mb-4" href="index.html">
+                        <i data-lucide="mountain" class="me-2 text-accent"></i>
+                        TrailTune<span class="text-accent">.</span>
+                    </a>
+                    <p class="opacity-75 mb-4">Premium MTB suspension workshop based in Whistler, BC. We specialize in
+                        keeping your ride plush, fast, and reliable.</p>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="footer-social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="footer-title">Services</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Fork Service</a></li>
+                        <li><a href="#">Shock Rebuild</a></li>
+                        <li><a href="#">Custom Tuning</a></li>
+                        <li><a href="#">Race Prep</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="footer-title">Company</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Tech Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="footer-title">Join the Workshop</h5>
+                    <p class="small opacity-75">Get monthly setup guides, service tips & early booking priority.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control newsletter-input" placeholder="Email Address">
+                        <button class="btn btn-primary-trailtune" type="button">Join</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-5 border-secondary">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="small mb-0 opacity-50">&copy; 2026 TrailTune MTB Works. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="d-flex gap-3 justify-content-center justify-content-md-end">
+                        <a href="#" class="opacity-50"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="opacity-50"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="opacity-50"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top Button -->
+    <button id="scroll-top" title="Go to top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        lucide.createIcons();
+
+        // Simple Filter Logic
+        const filterBtns = document.querySelectorAll('[data-filter]');
+        const items = document.querySelectorAll('.service-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.getAttribute('data-filter');
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                items.forEach(item => {
+                    if (filter === 'all' || item.classList.contains(filter)) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

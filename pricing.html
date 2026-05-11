@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing & Tools | TrailTune MTB Suspension</title>
+
+    <!-- CSS Frameworks & Plugins -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="dark-theme">
+
+    <!-- Navigation (Reused) -->
+    <nav class="navbar navbar-expand-xl sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i data-lucide="mountain" class="me-2 text-accent"></i>
+                TrailTune<span class="text-accent">.</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Home
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="homeDropdown">
+                            <li><a class="dropdown-item" href="index.html">Home 1</a></li>
+                            <li><a class="dropdown-item" href="home-2.html">Home 2</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="service-details.html">Suspension Tuning</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="ms-lg-4 d-flex align-items-center mt-3 mt-lg-0">
+                    <button id="theme-toggle" class="btn btn-link text-white p-0 me-3"><i
+                            data-lucide="sun"></i></button>
+                    <button id="rtl-toggle" class="btn btn-link text-white p-0 me-3"><i
+                            data-lucide="arrow-left-right"></i></button>
+                    <a href="signup.html" class="btn btn-primary-trailtune btn-trailtune btn-sm">Signup</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="bg-accent py-5">
+        <div class="container text-center">
+            <h6 class="text-white" data-aos="fade-up">TRANSPARENT PRICING</h6>
+            <h1 class="display-3 text-white" data-aos="fade-up" data-aos-delay="100">Service Tiers & Tools</h1>
+        </div>
+    </section>
+
+    <!-- Pricing Cards -->
+    <section>
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                <!-- Basic Care -->
+                <div class="col-lg-4" data-aos="fade-up">
+                    <div class="card card-trailtune p-5 text-center h-100">
+                        <h4 class="text-uppercase mb-4">Basic Care</h4>
+                        <div class="h1 mb-4">From <span class="text-accent">$85</span></div>
+                        <p class="small opacity-75 mb-5">Ideal for mid-season refreshes. Keeps stiction low and
+                            performance consistent.</p>
+                        <ul class="list-unstyled text-start mb-5">
+                            <li class="mb-3"><i data-lucide="check" class="text-accent me-2"></i> Lower Leg Service</li>
+                            <li class="mb-3"><i data-lucide="check" class="text-accent me-2"></i> Air Can Service</li>
+                            <li class="mb-3"><i data-lucide="check" class="text-accent me-2"></i> Wiper Seal Replace
+                            </li>
+                            <li class="mb-3"><i data-lucide="minus" class="opacity-25 me-2"></i> No Damper Rebuild</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline-trailtune btn-trailtune mt-auto">BOOK BASIC</a>
+                    </div>
+                </div>
+                <!-- Full Rebuild -->
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card card-trailtune p-5 text-center h-100 border-accent">
+                        <div class="badge bg-accent position-absolute top-0 start-50 translate-middle">MOST POPULAR
+                        </div>
+                        <h4 class="text-uppercase mb-4">Full Rebuild</h4>
+                        <div class="h1 mb-4">From <span class="text-accent">$160</span></div>
+                        <p class="small opacity-75 mb-5">The factory reset. Complete overhaul of all internals, dampers,
+                            and seals.</p>
+                        <ul class="list-unstyled text-start mb-5">
+                            <li class="mb-3"><i data-lucide="check" class="text-accent me-2"></i> Everything in Basic
+                            </li>
+                            <li class="mb-3"><i data-lucide="check" class="text-accent me-2"></i> Full Damper Rebuild
+                            </li>
+                            <li class="mb-3"><i data-lucide="check" class="text-accent me-2"></i> Nitrogen Charge</li>
+                            <li class="mb-3"><i data-lucide="check" class="text-accent me-2"></i> Vacuum Bleeding</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary-trailtune btn-trailtune mt-auto">BOOK REBUILD</a>
+                    </div>
+                </div>
+                <!-- Race Prep -->
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card card-trailtune p-5 text-center h-100">
+                        <h4 class="text-uppercase mb-4">Race Prep</h4>
+                        <div class="h1 mb-4">From <span class="text-accent">$280</span></div>
+                        <p class="small opacity-75 mb-5">For the podium seekers. Custom valving and ultra-fast
+                            turnaround included.</p>
+                        <ul class="list-unstyled text-start mb-5">
+                            <li class="mb-3"><i data-lucide="check" class="text-accent me-2"></i> Everything in Full
+                            </li>
+                            <li class="mb-3"><i data-lucide="check" class="text-accent me-2"></i> Custom Shim Stack</li>
+                            <li class="mb-3"><i data-lucide="check" class="text-accent me-2"></i> 48-Hour Rush Service
+                            </li>
+                            <li class="mb-3"><i data-lucide="check" class="text-accent me-2"></i> Telemetry Analysis
+                            </li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline-trailtune btn-trailtune mt-auto">GO RACE PREP</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spring Rate Calculator Widget -->
+    <section class="bg-dark-section">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h6 class="text-accent mb-3">TECH TOOLS</h6>
+                    <h2 class="display-4 mb-4">Spring Rate Calculator</h2>
+                    <p class="mb-5">Not sure if your spring rate is right? Use our technical calculator to find your
+                        ideal starting point for coil or air suspension.</p>
+                    <form id="spring-rate-calc" class="p-4 border border-secondary">
+                        <div class="row g-3">
+                            <div class="col-md-8">
+                                <label class="form-label small text-uppercase opacity-50">Rider Weight</label>
+                                <input type="number" id="rider-weight" class="form-control newsletter-input" value="75">
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label small text-uppercase opacity-50">Unit</label>
+                                <select id="weight-unit" class="form-select newsletter-input">
+                                    <option value="kg">KG</option>
+                                    <option value="lb">LB</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small text-uppercase opacity-50">Bike Discipline</label>
+                                <select id="bike-type" class="form-select newsletter-input">
+                                    <option value="trail">Trail (130-150mm)</option>
+                                    <option value="enduro">Enduro (160-180mm)</option>
+                                    <option value="dh">Downhill (200mm+)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small text-uppercase opacity-50">Riding Style</label>
+                                <select id="riding-style" class="form-select newsletter-input">
+                                    <option value="smooth">Smooth/Flow</option>
+                                    <option value="neutral" selected>Neutral/All-Round</option>
+                                    <option value="aggressive">Aggressive/Hard Charger</option>
+                                </select>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="p-5 border border-accent h-100 d-flex flex-column justify-content-center">
+                        <h4 class="mb-5 text-center">RECOMMENDED SETUP</h4>
+                        <div class="row text-center g-4">
+                            <div class="col-md-4">
+                                <h6 class="small opacity-50 text-uppercase">Coil Rate</h6>
+                                <h2 id="calc-output-rate" class="text-accent">--</h2>
+                            </div>
+                            <div class="col-md-4 border-start border-secondary">
+                                <h6 class="small opacity-50 text-uppercase">Air Pressure</h6>
+                                <h2 id="calc-output-psi" class="text-accent">--</h2>
+                            </div>
+                            <div class="col-md-4 border-start border-secondary">
+                                <h6 class="small opacity-50 text-uppercase">Target Sag</h6>
+                                <h2 id="calc-output-sag" class="text-accent">--</h2>
+                            </div>
+                        </div>
+                        <p class="small text-center mt-5 opacity-50">Note: These are baseline values. Optimal setup
+                            varies by frame leverage ratio and linkage design.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Turnaround Estimator Tool -->
+    <section>
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center" data-aos="fade-up">
+                    <h6 class="text-accent">PLAN YOUR SERVICE</h6>
+                    <h2 class="display-4 mb-5">Turnaround Estimator</h2>
+                    <div class="p-5 border border-secondary text-start">
+                        <div class="row g-4 align-items-end">
+                            <div class="col-md-6">
+                                <label class="form-label small text-uppercase opacity-50">Select Service</label>
+                                <select id="estimator-service" class="form-select newsletter-input">
+                                    <option value="fork-lower">Fork Lower Leg</option>
+                                    <option value="fork-full" selected>Fork Full Rebuild</option>
+                                    <option value="shock-air">Shock Air Can</option>
+                                    <option value="shock-full">Shock Full Rebuild</option>
+                                    <option value="tuning">Custom Tuning</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-check form-switch mb-2">
+                                    <input class="form-check-input" type="checkbox" id="estimator-rush">
+                                    <label class="form-check-label" for="estimator-rush">Rush Service (48h
+                                        Guaranteed)</label>
+                                </div>
+                            </div>
+                        </div>
+                        <hr class="my-5 border-secondary">
+                        <div class="row text-center">
+                            <div class="col-md-6">
+                                <h6 class="small opacity-50 text-uppercase">Est. Completion</h6>
+                                <h3 id="estimator-date" class="text-white">--</h3>
+                            </div>
+                            <div class="col-md-6">
+                                <h6 class="small opacity-50 text-uppercase">Estimated Price</h6>
+                                <h3 id="estimator-price" class="text-accent">--</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add-Ons & Wholesale -->
+    <section class="bg-black border-top border-secondary">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6" data-aos="fade-up">
+                    <h4 class="mb-4 text-uppercase">Service Add-Ons</h4>
+                    <ul class="list-unstyled">
+                        <li class="d-flex justify-content-between border-bottom border-secondary py-3">
+                            <span>Rush 48hr Service</span>
+                            <span class="text-accent">+$40</span>
+                        </li>
+                        <li class="d-flex justify-content-between border-bottom border-secondary py-3">
+                            <span>Return Shipping (Canada-wide)</span>
+                            <span class="text-accent">+$25</span>
+                        </li>
+                        <li class="d-flex justify-content-between border-bottom border-secondary py-3">
+                            <span>Custom Shim Stack Modification</span>
+                            <span class="text-accent">+$60</span>
+                        </li>
+                        <li class="d-flex justify-content-between border-bottom border-secondary py-3">
+                            <span>Full Bike Suspension Assessment</span>
+                            <span class="text-accent">+$50</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="p-5 bg-dark-section border border-secondary text-center">
+                        <i data-lucide="briefcase" class="text-accent mb-3" size="48"></i>
+                        <h4 class="mb-3">TRADE & WHOLESALE</h4>
+                        <p class="opacity-75 mb-4">Are you a bike shop or fleet operator? We offer trade pricing and
+                            priority scheduling for bulk service accounts.</p>
+                        <a href="contact.html" class="btn btn-outline-trailtune btn-trailtune">INQUIRE ABOUT TRADE</a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-5 text-center opacity-50">
+                <p class="small mb-4">Accepted Payment Methods</p>
+                <div class="d-flex gap-4 justify-content-center h4">
+                    <span>STRIPE</span>
+                    <span>PAYPAL</span>
+                    <span>VISA</span>
+                    <span>MASTERCARD</span>
+                    <span>CASH</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer Placeholder -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a class="navbar-brand d-flex align-items-center mb-4" href="index.html">
+                        <i data-lucide="mountain" class="me-2 text-accent"></i>
+                        TrailTune<span class="text-accent">.</span>
+                    </a>
+                    <p class="opacity-75 mb-4">Premium MTB suspension workshop based in Whistler, BC. We specialize in
+                        keeping your ride plush, fast, and reliable.</p>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="footer-social-link"><i class="fab
+                            fa-instagram"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab
+                            fa-facebook-f"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab
+                            fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="footer-title">Services</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Fork Service</a></li>
+                        <li><a href="#">Shock Rebuild</a></li>
+                        <li><a href="#">Custom Tuning</a></li>
+                        <li><a href="#">Race Prep</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="footer-title">Company</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Tech Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="footer-title">Join the Workshop</h5>
+                    <p class="small opacity-75">Get monthly setup guides, service tips & early booking priority.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control newsletter-input" placeholder="Email Address">
+                        <button class="btn btn-primary-trailtune" type="button">Join</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-5 border-secondary">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="small mb-0 opacity-50">&copy; 2026 TrailTune MTB Works. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="d-flex gap-3 justify-content-center justify-content-md-end">
+                        <a href="#" class="opacity-50"><i class="fab
+                            fa-instagram"></i></a>
+                        <a href="#" class="opacity-50"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="opacity-50"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top Button -->
+    <button id="scroll-top" title="Go to top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/spring-rate-calculator.js"></script>
+    <script src="assets/js/turnaround-estimator.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
