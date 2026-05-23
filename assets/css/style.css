@@ -583,7 +583,7 @@ body.light-theme .accordion-button::after {
 }
 
 .auth-card-centered {
-    background: var(--dark-gray);
+    background: #121212; /* Dark form box container for dark mode */
     border: 1px solid var(--border-color);
     padding: 50px;
     width: 100%;
@@ -615,6 +615,7 @@ body.light-theme .accordion-button::after {
         top: 15px !important;
         right: 15px !important;
     }
+
     .auth-card-centered {
         padding: 30px 20px !important;
         margin-top: 40px;
@@ -638,7 +639,7 @@ body.light-theme .accordion-button::after {
 
 .password-toggle:hover {
     opacity: 1;
-    color: var(--accent-orange);
+    color: var(--accent-orange) !important;
 }
 
 .social-auth-btns {
@@ -682,6 +683,7 @@ body.light-theme .accordion-button::after {
 .auth-divider hr {
     margin: 0;
     opacity: 0.2;
+    border-color: var(--border-color) !important;
 }
 
 .auth-divider span {
@@ -689,7 +691,7 @@ body.light-theme .accordion-button::after {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    background: var(--dark-gray);
+    background: #121212; /* Matches dark form box background */
     padding: 0 15px;
     font-size: 11px;
     font-weight: 700;
@@ -704,6 +706,7 @@ body.light-theme .accordion-button::after {
         padding: 0 8px !important;
         letter-spacing: 0 !important;
     }
+
     .auth-card-centered p.small {
         font-size: 0.7rem !important;
         white-space: nowrap !important;
@@ -723,6 +726,26 @@ body.light-theme .accordion-button::after {
 
 .auth-card-centered h3,
 .auth-card-centered .navbar-brand {
+    color: var(--light-gray) !important;
+}
+
+.auth-card-centered .form-label {
+    color: var(--light-gray) !important;
+    opacity: 0.8 !important;
+}
+
+/* Specific styling for input fields inside the auth container */
+.auth-card-centered .newsletter-input {
+    background: #1F2937 !important; /* Dark grey input fields in dark mode */
+    border: 1px solid var(--border-color) !important;
+    color: var(--pure-white) !important;
+}
+
+.auth-card-centered .newsletter-input::placeholder {
+    color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.auth-card-centered .form-check-label {
     color: var(--light-gray) !important;
 }
 

@@ -5,7 +5,7 @@
 
 body.light-theme {
     --primary-black: #FFFFFF;
-    --accent-orange: #F97316;
+    --accent-orange: #C2410C; /* Darker orange for WCAG AA compliance (contrast ratio > 4.5:1 on light backgrounds) */
     --secondary-gray: #4B5563;
     --dark-gray: #F9FAFB;
     --light-gray: #1F2937;
@@ -113,6 +113,10 @@ body.light-theme .newsletter-input {
     color: #1F2937;
 }
 
+body.light-theme .form-check-label {
+    color: var(--light-gray) !important;
+}
+
 body.light-theme .newsletter-input::placeholder {
     color: rgba(0, 0, 0, 0.4) !important;
 }
@@ -141,4 +145,58 @@ body.light-theme .dropdown-item:active,
 body.light-theme .dropdown-item:hover {
     background-color: transparent !important;
     color: var(--accent-orange) !important;
+}
+
+/* Light theme overrides for auth card and form fields */
+body.light-theme .auth-card-centered {
+    background: #F3F4F6 !important; /* Light grey form container in light mode */
+    border-color: #D1D5DB !important;
+    color: #1F2937 !important;
+}
+
+body.light-theme .auth-card-centered h3,
+body.light-theme .auth-card-centered .navbar-brand {
+    color: #0D0D0D !important;
+}
+
+body.light-theme .auth-card-centered .form-label {
+    color: #1F2937 !important;
+}
+
+body.light-theme .auth-card-centered .newsletter-input {
+    background: #FFFFFF !important; /* White input fields in light mode */
+    border-color: #D1D5DB !important;
+    color: #0D0D0D !important;
+}
+
+body.light-theme .auth-card-centered .newsletter-input::placeholder {
+    color: #9CA3AF !important;
+}
+
+body.light-theme .auth-card-centered .password-toggle {
+    color: #4B5563 !important;
+}
+
+body.light-theme .auth-card-centered .social-btn {
+    border-color: #D1D5DB !important;
+    color: #1F2937 !important;
+}
+
+body.light-theme .auth-card-centered .auth-divider hr {
+    border-color: #D1D5DB !important;
+    opacity: 0.5 !important;
+}
+
+body.light-theme .auth-card-centered .auth-divider span {
+    background: #F3F4F6 !important;
+    color: #6B7280 !important;
+}
+
+body.light-theme .auth-card-centered .form-check-label {
+    color: #4B5563 !important;
+}
+
+body.light-theme .auth-card-centered .text-white-50 {
+    color: #4B5563 !important;
+    opacity: 0.85 !important;
 }
